@@ -1,0 +1,11 @@
+{
+  "username": "<BROWSERSTACK_USER_ENV>",
+  "access_key": "<BROWSERSTACK_KEY_ENV>",
+  "capabilities": [
+    {"browserName": "Chrome", "browser_version": "120.0", "os": "Windows", "os_version": "10", "name": "BS-Chrome-Win10", "build": "Round2-RohanGowda"},
+    {"browserName": "Firefox", "browser_version": "122.0", "os": "Windows", "os_version": "11", "name": "BS-Firefox-Win11", "build": "Round2-RohanGowda"},
+    {"browserName": "Safari", "browser_version": "16.0", "os": "OS X", "os_version": "Ventura", "name": "BS-Safari-macOS", "build": "Round2-RohanGowda"},
+    {"device": "iPhone 15 Pro", "real_mobile": true, "os_version": "17.0", "browserName": "Safari", "name": "BS-iPhone", "build": "Round2-RohanGowda"},
+    {"device": "Samsung Galaxy S24", "real_mobile": true, "os_version": "14.4", "browserName": "Chrome", "name": "BS-Android", "build": "Round2-RohanGowda"}
+  ]
+}

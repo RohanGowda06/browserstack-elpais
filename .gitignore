@@ -1,0 +1,16 @@
+# Ignore Python virtual environment
+.venv/
+venv/
+
+# Cache & temp files
+__pycache__/
+*.pyc
+
+# Outputs (optional)
+outputs/
+
+# Environment variables
+.env
+
+# macOS junk
+.DS_Store
